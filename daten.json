@@ -1,0 +1,140 @@
+{
+ "firma": "Agrar-Produkte eG Spornitz",
+ "firma_genitiv": "von der Agrar-Produkte eG Spornitz",
+ "stelle": "Leitung Herdenmanagement Mutterkuhhaltung (m/w/d)",
+ "ort": "Spornitz",
+ "plz": "19372",
+ "branche": "landwirtschaft",
+ "stelle_id": 1553,
+ "farbe_primary": "#1B5214",
+ "farbe_secondary": "#F0B816",
+ "region_badge": "Spornitz & Umgebung",
+ "benefit_top": "Wohnraum-Angebot",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Flexible Arbeitszeiten",
+  "Wohnraum-Angebot (kostenlos oder entgeltlich)",
+  "Hilfe bei der Wohnungssuche",
+  "Firmenhandy",
+  "Junges, dynamisches Team mit moderner Technik"
+ ],
+ "aufgaben": [
+  "Du leitest das Herdenmanagement an vier Standorten und entwickelst es weiter",
+  "Du führst ein Team von 6 bis 8 Mitarbeitenden und planst die Einsätze",
+  "Du planst die Futterrationen und kontrollierst die Futterqualität",
+  "Du verantwortest das Weidemanagement auf rund 2.000 ha Grünland",
+  "Du dokumentierst und stimmst dich mit dem Tierarzt ab",
+  "Du bist Ansprechpartner bei Kontrollen und Audits"
+ ],
+ "anforderung": "Wünschenswert ist eine Ausbildung zum Tierwirt (m/w/d) oder ein Bachelor/Master in Agrar- bzw. Nutztierwissenschaften. Du bringst Erfahrung mit (größeren) Mutterkuhbeständen mit, Führungserfahrung ist von Vorteil. Du kennst dich mit der Software „Herde Plus“ und MS Office aus und arbeitest eigenständig und selbstorganisiert. Führerschein Klasse B, BE und T von Vorteil.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Tierwirt / Rinderhaltung",
+   "icon": "🐄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung + Führungserfahrung",
+     "icon": "👔"
+    },
+    {
+     "label": "Ausbildung + Erfahrung mit Mutterkühen",
+     "icon": "🎓"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    }
+   ]
+  },
+  {
+   "label": "Landwirtschaft / Agrarstudium",
+   "icon": "🌾",
+   "qualifikationen": [
+    {
+     "label": "Bachelor/Master Agrar- oder Nutztierwiss.",
+     "icon": "🎓"
+    },
+    {
+     "label": "Ausbildung zum Landwirt",
+     "icon": "🚜"
+    },
+    {
+     "label": "Erfahren ohne Abschluss",
+     "icon": "💪"
+    }
+   ]
+  },
+  {
+   "label": "Quereinstieg / anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Ausbildung in anderem Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Erfahren ohne Ausbildung",
+     "icon": "💪"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, B, BE und T",
+   "icon": "🚜"
+  },
+  {
+   "label": "Ja, B und BE",
+   "icon": "🚙"
+  },
+  {
+   "label": "Nur Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1991",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "35",
+    "label": "Mitarbeiter"
+   },
+   {
+    "zahl": "2.000 ha",
+    "label": "Grünland"
+   }
+  ],
+  "text": "Die Agrar-Produkte eG Spornitz hält knapp 1.000 Mutterkühe (Fleckvieh x Uckermärker) an drei konventionellen und einem ökologisch bewirtschafteten Standort. Rund 2.000 Hektar Grünland stehen für Weidehaltung und Futterproduktion zur Verfügung."
+ },
+ "kunde_tab": "147 Agrar Spornitz",
+ "quelle": "https://agrar-spornitz.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/f01-kuehe-weide-liegend.jpg",
+ "bilder": [
+  "img/f02-herde-weide.jpg",
+  "img/f03-kuehe-weg.jpg",
+  "img/f04-stall-kuehe.jpg",
+  "img/f05-futterernte.jpg",
+  "img/f06-maehdrescher.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Spornitz (19372)"
+ },
+ "meta_geo": [
+  "Bahnhofstraße 10, 19372 Spornitz"
+ ]
+}
