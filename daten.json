@@ -24,7 +24,7 @@
   "Du planst die Futterrationen und kontrollierst die Futterqualität",
   "Du verantwortest das Weidemanagement auf rund 2.000 ha Grünland",
   "Du dokumentierst und stimmst dich mit dem Tierarzt ab",
-  "Du bist Ansprechpartner bei Kontrollen und Audits"
+  "Du bist Ansprechperson bei Kontrollen und Audits"
  ],
  "anforderung": "Wünschenswert ist eine Ausbildung zum Tierwirt (m/w/d) oder ein Bachelor/Master in Agrar- bzw. Nutztierwissenschaften. Du bringst Erfahrung mit (größeren) Mutterkuhbeständen mit, Führungserfahrung ist von Vorteil. Du kennst dich mit der Software „Herde Plus“ und MS Office aus und arbeitest eigenständig und selbstorganisiert. Führerschein Klasse B, BE und T von Vorteil.",
  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
@@ -45,7 +45,8 @@
      "label": "Erfahren ohne Ausbildung",
      "icon": "💪"
     }
-   ]
+   ],
+   "anzeige": "Tierwirt (m/w/d) / Rinderhaltung"
   },
   {
    "label": "Landwirtschaft / Agrarstudium",
@@ -57,7 +58,8 @@
     },
     {
      "label": "Ausbildung zum Landwirt",
-     "icon": "🚜"
+     "icon": "🚜",
+     "anzeige": "Ausbildung zum Landwirt (m/w/d)"
     },
     {
      "label": "Erfahren ohne Abschluss",
@@ -110,7 +112,7 @@
    },
    {
     "zahl": "35",
-    "label": "Mitarbeiter"
+    "label": "Mitarbeitende"
    },
    {
     "zahl": "2.000 ha",

@@ -387,7 +387,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 16px 34px;t
       <li>Du planst die Futterrationen und kontrollierst die Futterqualität</li>
       <li>Du verantwortest das Weidemanagement auf rund 2.000 ha Grünland</li>
       <li>Du dokumentierst und stimmst dich mit dem Tierarzt ab</li>
-      <li>Du bist Ansprechpartner bei Kontrollen und Audits</li>
+      <li>Du bist Ansprechperson bei Kontrollen und Audits</li>
         </ul>
       </div>
       <div class="job-card" data-animate style="--d:.08s">
@@ -400,7 +400,7 @@ footer{background:#fff;border-top:1px solid var(--line);padding:30px 16px 34px;t
 <section class="sec ueber-sec">
   <div class="sec-in">
     <h2 data-animate>Über Agrar-Produkte eG Spornitz</h2>
-    <div class="ueber-card" data-animate style="--d:.08s"><div class="ueber-fakten"><div class="uf"><b>1991</b><span>gegründet</span></div><div class="uf"><b>35</b><span>Mitarbeiter</span></div><div class="uf"><b>2.000 ha</b><span>Grünland</span></div></div><p class="ueber-text">Die Agrar-Produkte eG Spornitz hält knapp 1.000 Mutterkühe (Fleckvieh x Uckermärker) an drei konventionellen und einem ökologisch bewirtschafteten Standort. Rund 2.000 Hektar Grünland stehen für Weidehaltung und Futterproduktion zur Verfügung.</p></div>
+    <div class="ueber-card" data-animate style="--d:.08s"><div class="ueber-fakten"><div class="uf"><b>1991</b><span>gegründet</span></div><div class="uf"><b>35</b><span>Mitarbeitende</span></div><div class="uf"><b>2.000 ha</b><span>Grünland</span></div></div><p class="ueber-text">Die Agrar-Produkte eG Spornitz hält knapp 1.000 Mutterkühe (Fleckvieh x Uckermärker) an drei konventionellen und einem ökologisch bewirtschafteten Standort. Rund 2.000 Hektar Grünland stehen für Weidehaltung und Futterproduktion zur Verfügung.</p></div>
   </div>
 </section>
 
@@ -606,9 +606,9 @@ var CFG = {"webhook": "https://hook.eu1.make.com/qbgtbw4765qldxs6k603mznvra7ml7s
 var MULTI_CONSENT_TEXT = "Ja, GreenCareers darf mein Profil passenden Betrieben in meiner Nähe vorstellen und mir passende Stellen & Karriere-Tipps per E-Mail schicken. | Details: Wir stellen dein Profil nur geprüften Betrieben in deiner Region vor – dein aktueller Arbeitgeber erfährt nichts. Per E-Mail bekommst du passende Stellenangebote und alle 2–4 Wochen Karriere-Tipps. Abmelden geht in jeder Mail mit einem Klick. Verantwortlich: GreenCareers GmbH · Datenschutzerklärung: https://www.green-careers.de/datenschutz";
 function gcMultiMore(b){var d=b.nextElementSibling,o=d.hasAttribute('hidden');if(o){d.removeAttribute('hidden')}else{d.setAttribute('hidden','')}b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Weniger anzeigen ▴':'Mehr dazu ▾';}
 var MULTI_CONSENT_VERSION = '2026-09-07';
-var FACHRICHTUNGEN = [{"label": "Tierwirt / Rinderhaltung", "icon": "🐄", "qualifikationen": [{"label": "Ausbildung + Führungserfahrung", "icon": "👔"}, {"label": "Ausbildung + Erfahrung mit Mutterkühen", "icon": "🎓"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}]}, {"label": "Landwirtschaft / Agrarstudium", "icon": "🌾", "qualifikationen": [{"label": "Bachelor/Master Agrar- oder Nutztierwiss.", "icon": "🎓"}, {"label": "Ausbildung zum Landwirt", "icon": "🚜"}, {"label": "Erfahren ohne Abschluss", "icon": "💪"}]}, {"label": "Quereinstieg / anderer Bereich", "icon": "🔄", "qualifikationen": [{"label": "Ausbildung in anderem Beruf", "icon": "📘"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Noch keine Berufserfahrung", "icon": "🎒"}]}];
+var FACHRICHTUNGEN = [{"label": "Tierwirt / Rinderhaltung", "icon": "🐄", "qualifikationen": [{"label": "Ausbildung + Führungserfahrung", "icon": "👔"}, {"label": "Ausbildung + Erfahrung mit Mutterkühen", "icon": "🎓"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}], "anzeige": "Tierwirt (m/w/d) / Rinderhaltung"}, {"label": "Landwirtschaft / Agrarstudium", "icon": "🌾", "qualifikationen": [{"label": "Bachelor/Master Agrar- oder Nutztierwiss.", "icon": "🎓"}, {"label": "Ausbildung zum Landwirt", "icon": "🚜", "anzeige": "Ausbildung zum Landwirt (m/w/d)"}, {"label": "Erfahren ohne Abschluss", "icon": "💪"}]}, {"label": "Quereinstieg / anderer Bereich", "icon": "🔄", "qualifikationen": [{"label": "Ausbildung in anderem Beruf", "icon": "📘"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Noch keine Berufserfahrung", "icon": "🎒"}]}];
 var STELLEN = [];   /* >1 Eintrag = kombinierte Kampagne: Stellen-Auswahl als Frage 1 */
-var QUALIFIKATIONEN = [{"label": "Ausgelernt", "icon": "🎓"}, {"label": "Meister / Techniker", "icon": "🏅"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Quereinsteiger", "icon": "🔄"}];
+var QUALIFIKATIONEN = [{"label": "Ausgelernt", "icon": "🎓"}, {"label": "Meister / Techniker", "icon": "🏅", "anzeige": "Meister / Techniker (m/w/d)"}, {"label": "Erfahren ohne Ausbildung", "icon": "💪"}, {"label": "Quereinsteiger", "icon": "🔄", "anzeige": "Quereinsteiger (m/w/d)"}];
 var FUEHRERSCHEIN = [{"label": "Ja, B, BE und T", "icon": "🚜"}, {"label": "Ja, B und BE", "icon": "🚙"}, {"label": "Nur Klasse B", "icon": "🚗"}, {"label": "Nein", "icon": "❌"}];
 var ZUSATZ = {"verfuegbarkeit": [{"label": "Sofort", "icon": "⚡"}, {"label": "Innerhalb von 4 Wochen", "icon": "📅"}, {"label": "In 1–3 Monaten", "icon": "🗓️"}, {"label": "Muss ich klären", "icon": "🤔"}], "situation": [{"label": "In Festanstellung", "icon": "💼"}, {"label": "Arbeitssuchend", "icon": "🔍"}, {"label": "In Ausbildung / Umschulung", "icon": "🎓"}, {"label": "Selbstständig", "icon": "🛠️"}]};
 
@@ -769,7 +769,7 @@ function renderOptions(boxId, list, field){
     b.setAttribute('data-value',f.label);
     b.innerHTML='<span class="ico"></span><span class="lbl"></span><span class="check"></span>';
     b.querySelector('.ico').textContent=f.icon||'👷';
-    b.querySelector('.lbl').textContent=f.label;
+    b.querySelector('.lbl').textContent=f.anzeige||f.label;
     if(f.sub){ var s=document.createElement('small'); s.className='osub'; s.textContent=f.sub; b.querySelector('.lbl').appendChild(s); }
     box.appendChild(b);
   });
@@ -802,7 +802,7 @@ function renderQualiFor(fachLabel){
     b.setAttribute('data-value',f.label);
     b.innerHTML='<span class="ico"></span><span class="lbl"></span><span class="arr">→</span>';
     b.querySelector('.ico').textContent=f.icon||'👷';
-    b.querySelector('.lbl').textContent=f.label;
+    b.querySelector('.lbl').textContent=f.anzeige||f.label;
     if(f.sub){ var s=document.createElement('small'); s.className='osub'; s.textContent=f.sub; b.querySelector('.lbl').appendChild(s); }
     box.appendChild(b);
   });
